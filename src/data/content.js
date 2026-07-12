@@ -61,7 +61,7 @@ export const projects = [
     description:
       'A machine learning system that predicts next-day temperature from historical weather data — built with lag features, rolling averages, and seasonal encodings, and served through a live Streamlit app.',
     tech: ['Python', 'Pandas', 'NumPy', 'Scikit-learn', 'Streamlit'],
-    github: 'https://github.com/Arjun-116/weather-forecasting-systemhttps://github.com/Arjun-116/Donor-near',
+    github: 'https://github.com/Arjun-116/weather-forecasting-system',
     demo: 'https://weather-prediction-system.streamlit.app/',
   },
   {
